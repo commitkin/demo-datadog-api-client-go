@@ -1,0 +1,60 @@
+interactions:
+- request:
+    body: |
+      {"data":{"attributes":{"api_key":"fakekey","email":"dev@datadog.com","name":"testlistcloudflareaccountsreturnsokresponse1704393643","resources":["web","dns"],"zones":["zone-id-1","zone-id-2"]},"type":"cloudflare-accounts"}}
+    form: {}
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+    id: 0
+    method: POST
+    url: https://api.datadoghq.com/api/v2/integrations/cloudflare/accounts
+  response:
+    body: '{"data":{"type":"cloudflare-accounts","id":"032c2a7bec2890a18b9ff810ffbaf789","attributes":{"resources":["web","dns"],"name":"testlistcloudflareaccountsreturnsokresponse1704393643","email":"dev@datadog.com","zones":["zone-id-1","zone-id-2"]}}}
+
+      '
+    code: 201
+    duration: 0ms
+    headers:
+      Content-Type:
+      - application/json
+    status: 201 Created
+- request:
+    body: ''
+    form: {}
+    headers:
+      Accept:
+      - application/json
+    id: 1
+    method: GET
+    url: https://api.datadoghq.com/api/v2/integrations/cloudflare/accounts
+  response:
+    body: '{"data":[{"type":"cloudflare-accounts","attributes":{"resources":["dns","worker"],"email":"dev@datadoghq.com","zones":["57d151866f1b1d5e4e0057aed6b9f4cb"],"name":"testing"},"id":"ae2b1fca515949e5d54fb22b8ed95575"},{"type":"cloudflare-accounts","attributes":{"resources":["web","dns"],"email":"dev@datadog.com","zones":["zone-id-1","zone-id-2"],"name":"testlistcloudflareaccountsreturnsokresponse1704393643"},"id":"032c2a7bec2890a18b9ff810ffbaf789"},{"type":"cloudflare-accounts","attributes":{"resources":[],"email":"","zones":[],"name":"testing_2"},"id":"8222b3d5b803354416362560a64a1725"},{"type":"cloudflare-accounts","attributes":{"resources":[],"email":"","zones":[],"name":"cloudflare-test"},"id":"fe0a70a58b246c3836c665e956f56bab"}]}
+
+      '
+    code: 200
+    duration: 0ms
+    headers:
+      Content-Type:
+      - application/json
+    status: 200 OK
+- request:
+    body: ''
+    form: {}
+    headers:
+      Accept:
+      - '*/*'
+    id: 2
+    method: DELETE
+    url: https://api.datadoghq.com/api/v2/integrations/cloudflare/accounts/032c2a7bec2890a18b9ff810ffbaf789
+  response:
+    body: ''
+    code: 204
+    duration: 0ms
+    headers:
+      Content-Type:
+      - text/html; charset=utf-8
+    status: 204 No Content
+version: 2

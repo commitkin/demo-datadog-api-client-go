@@ -1,0 +1,63 @@
+interactions:
+- request:
+    body: |
+      {"data":{"attributes":{"compute":{"aggregation_type":"count"},"filter":{"query":"source:Test-Update_a_log_based_metric_returns_OK_response-1686138930"}},"id":"Test-Update_a_log_based_metric_returns_OK_response-1686138930","type":"logs_metrics"}}
+    form: {}
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+    id: 0
+    method: POST
+    url: https://api.datadoghq.com/api/v2/logs/config/metrics
+  response:
+    body: '{"data":{"id":"Test_Update_a_log_based_metric_returns_OK_response_1686138930","attributes":{"filter":{"query":"source:Test-Update_a_log_based_metric_returns_OK_response-1686138930"},"group_by":[],"compute":{"aggregation_type":"count"}},"type":"logs_metrics"}}
+
+      '
+    code: 200
+    duration: 0ms
+    headers:
+      Content-Type:
+      - application/json
+    status: 200 OK
+- request:
+    body: |
+      {"data":{"attributes":{"filter":{"query":"source:Test-Update_a_log_based_metric_returns_OK_response-1686138930-updated"}},"type":"logs_metrics"}}
+    form: {}
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+    id: 1
+    method: PATCH
+    url: https://api.datadoghq.com/api/v2/logs/config/metrics/Test_Update_a_log_based_metric_returns_OK_response_1686138930
+  response:
+    body: '{"data":{"id":"Test_Update_a_log_based_metric_returns_OK_response_1686138930","attributes":{"filter":{"query":"source:Test-Update_a_log_based_metric_returns_OK_response-1686138930-updated"},"group_by":[],"compute":{"aggregation_type":"count"}},"type":"logs_metrics"}}
+
+      '
+    code: 200
+    duration: 0ms
+    headers:
+      Content-Type:
+      - application/json
+    status: 200 OK
+- request:
+    body: ''
+    form: {}
+    headers:
+      Accept:
+      - '*/*'
+    id: 2
+    method: DELETE
+    url: https://api.datadoghq.com/api/v2/logs/config/metrics/Test_Update_a_log_based_metric_returns_OK_response_1686138930
+  response:
+    body: ''
+    code: 204
+    duration: 0ms
+    headers:
+      Content-Type:
+      - text/html; charset=utf-8
+    status: 204 No Content
+version: 2

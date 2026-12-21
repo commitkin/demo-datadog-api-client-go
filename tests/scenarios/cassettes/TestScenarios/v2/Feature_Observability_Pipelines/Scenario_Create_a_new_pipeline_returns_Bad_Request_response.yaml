@@ -1,0 +1,28 @@
+interactions:
+- request:
+    body: |
+      {"data":{"attributes":{"config":{"destinations":[{"id":"datadog-logs-destination","inputs":["my-processor-group"],"type":"datadog_logs"}],"processor_groups":[{"enabled":true,"id":"unknown-processor","include":"service:my-service","inputs":["datadog-agent-source"],"processors":[{"enabled":true,"id":"filter-processor","include":"status:error","type":"filter"}]}],"sources":[{"id":"datadog-agent-source","type":"datadog_agent"}]},"name":"Main Observability Pipeline"},"type":"pipelines"}}
+    form: {}
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+    id: 0
+    method: POST
+    url: https://api.datadoghq.com/api/v2/obs-pipelines/pipelines
+  response:
+    body: '{"errors":[{"title":"Component with ID my-processor-group is an unknown
+      component","meta":{"message":"Component with ID my-processor-group is an unknown
+      component"}},{"title":"The following components are unused: [datadog-agent-source
+      unknown-processor]","meta":{"message":"The following components are unused:
+      [datadog-agent-source unknown-processor]"}}]}
+
+      '
+    code: 400
+    duration: 0ms
+    headers:
+      Content-Type:
+      - application/json
+    status: 400 Bad Request
+version: 2

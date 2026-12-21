@@ -1,0 +1,54 @@
+---
+version: 2
+interactions:
+    - id: 0
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        transfer_encoding: []
+        trailer: {}
+        host: api.datadoghq.com
+        remote_addr: ""
+        request_uri: ""
+        body: ""
+        form: {}
+        headers:
+            Accept:
+                - application/json
+            User-Agent:
+                - datadog-api-client-go/2.26.1+dev (go go1.21.0; os darwin; arch arm64)
+            X-Datadog-Parent-Id:
+                - "1147890079339465938"
+            X-Datadog-Sampling-Priority:
+                - "2"
+            X-Datadog-Trace-Id:
+                - "4998324798915125520"
+        url: https://api.datadoghq.com/api/v1/metrics/ametric
+        method: GET
+      response:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        transfer_encoding: []
+        trailer: {}
+        content_length: 24
+        uncompressed: false
+        body: '{"errors":["Forbidden"]}'
+        headers:
+            Connection:
+                - keep-alive
+            Content-Length:
+                - "24"
+            Content-Type:
+                - application/json
+            Date:
+                - Thu, 23 May 2024 20:32:35 GMT
+            Strict-Transport-Security:
+                - max-age=31536000; includeSubDomains; preload
+            X-Content-Type-Options:
+                - nosniff
+        status: 403 Forbidden
+        code: 403
+        duration: 82.938083ms

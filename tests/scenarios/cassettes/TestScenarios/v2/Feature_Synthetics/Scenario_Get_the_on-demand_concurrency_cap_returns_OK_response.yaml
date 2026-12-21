@@ -1,0 +1,21 @@
+interactions:
+- request:
+    body: ''
+    form: {}
+    headers:
+      Accept:
+      - application/json
+    id: 0
+    method: GET
+    url: https://api.datadoghq.com/api/v2/synthetics/settings/on_demand_concurrency_cap
+  response:
+    body: '{"data":{"type":"on_demand_concurrency_cap","attributes":{"on_demand_concurrency_cap":20}}}
+
+      '
+    code: 200
+    duration: 0ms
+    headers:
+      Content-Type:
+      - application/json
+    status: 200 OK
+version: 2

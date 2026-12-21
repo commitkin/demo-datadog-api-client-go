@@ -1,0 +1,60 @@
+interactions:
+- request:
+    body: |
+      {"data":{"attributes":{"api_key":"TestListFastlyaccountsreturnsOKresponse1678702250","name":"Test-List_Fastly_accounts_returns_OK_response-1678702250","services":[]},"type":"fastly-accounts"}}
+    form: {}
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+    id: 0
+    method: POST
+    url: https://api.datadoghq.com/api/v2/integrations/fastly/accounts
+  response:
+    body: '{"data":{"type":"fastly-accounts","attributes":{"name":"Test-List_Fastly_accounts_returns_OK_response-1678702250","services":[]},"id":"07ec97dd43cd794c847ecf15cb25eb1c"}}
+
+      '
+    code: 201
+    duration: 0ms
+    headers:
+      Content-Type:
+      - application/json
+    status: 201 Created
+- request:
+    body: ''
+    form: {}
+    headers:
+      Accept:
+      - application/json
+    id: 1
+    method: GET
+    url: https://api.datadoghq.com/api/v2/integrations/fastly/accounts
+  response:
+    body: '{"data":[{"type":"fastly-accounts","attributes":{"name":"Test-List_Fastly_accounts_returns_OK_response-1678702250","services":[]},"id":"07ec97dd43cd794c847ecf15cb25eb1c"}]}
+
+      '
+    code: 200
+    duration: 0ms
+    headers:
+      Content-Type:
+      - application/json
+    status: 200 OK
+- request:
+    body: ''
+    form: {}
+    headers:
+      Accept:
+      - '*/*'
+    id: 2
+    method: DELETE
+    url: https://api.datadoghq.com/api/v2/integrations/fastly/accounts/07ec97dd43cd794c847ecf15cb25eb1c
+  response:
+    body: ''
+    code: 204
+    duration: 0ms
+    headers:
+      Content-Type:
+      - text/html; charset=utf-8
+    status: 204 No Content
+version: 2
